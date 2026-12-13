@@ -1,0 +1,18 @@
+# build output
+Powersoft.dylib
+*.dylib
+*.a
+*.o
+*.dSYM/
+
+# dependencies
+deps/
+libs/
+build/
+
+# tooling noise
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
